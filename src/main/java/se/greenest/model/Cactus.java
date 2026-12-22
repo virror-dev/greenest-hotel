@@ -11,7 +11,7 @@ public class Cactus extends Plant {
 
     @Override
     public double calculateDailyLiquidLiters() {
-        return 0.02 * getLengthMeters();
+        return 0.02;
     }
 
     @Override

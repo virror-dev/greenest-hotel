@@ -11,7 +11,7 @@ public class CarnivorousPlant extends Plant {
 
     @Override
     public double calculateDailyLiquidLiters() {
-        return 0.2 * getLengthMeters();
+        return 0.1 + (0.2 * getLengthMeters());
     }
 
     @Override
