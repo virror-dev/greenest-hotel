@@ -28,6 +28,7 @@ class PlantPolymorphismTest {
 
         int index = 0;
         for (Plant plant : plants) {
+            // Polymorfism: rätt calculateDailyLiquidLiters() anropas per subklass
             assertEquals(expectedLiters[index], plant.calculateDailyLiquidLiters(), DELTA);
             assertEquals(expectedTypes[index], plant.getLiquidType());
             index++;

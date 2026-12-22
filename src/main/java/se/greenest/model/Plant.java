@@ -1,5 +1,6 @@
 package se.greenest.model;
 
+// Interface: Plant implementerar Waterable
 public abstract class Plant implements Waterable {
     private final int id;
     private final String name;

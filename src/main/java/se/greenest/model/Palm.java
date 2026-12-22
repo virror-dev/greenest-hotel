@@ -1,5 +1,6 @@
 package se.greenest.model;
 
+// Arv: Palm ärver från Plant
 public class Palm extends Plant {
     private static final double LITERS_PER_METER = 0.5;
 
