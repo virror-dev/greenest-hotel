@@ -1,6 +1,8 @@
 package se.greenest.model;
 
 public class Palm extends Plant {
+    private static final double LITERS_PER_METER = 0.5;
+
     public Palm(int id, String name, double lengthMeters) {
         super(id, name, PlantType.PALM, lengthMeters);
     }
@@ -11,7 +13,7 @@ public class Palm extends Plant {
 
     @Override
     public double calculateDailyLiquidLiters() {
-        return 0.5 * getLengthMeters();
+        return LITERS_PER_METER * getLengthMeters();
     }
 
     @Override

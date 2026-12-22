@@ -1,6 +1,9 @@
 package se.greenest.model;
 
 public class CarnivorousPlant extends Plant {
+    private static final double BASE_LIQUID_LITERS = 0.1;
+    private static final double LITERS_PER_METER = 0.2;
+
     public CarnivorousPlant(int id, String name, double lengthMeters) {
         super(id, name, PlantType.CARNIVOROUS, lengthMeters);
     }
@@ -11,7 +14,7 @@ public class CarnivorousPlant extends Plant {
 
     @Override
     public double calculateDailyLiquidLiters() {
-        return 0.1 + (0.2 * getLengthMeters());
+        return BASE_LIQUID_LITERS + (LITERS_PER_METER * getLengthMeters());
     }
 
     @Override
